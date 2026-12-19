@@ -2,6 +2,12 @@
 	"name": "b13/vh_imagedata",
 	"type": "typo3-cms-extension",
 	"description": "Viewhelper for accessing data of a (processed) image for further use (like <img>-tag w/ lazy loading etc.)",
+	"homepage": "https://b13.com/typo3-extensions?utm_source=packagist&utm_medium=referral&utm_campaign=vh-imagedata",
+	"support": {
+		"docs": "https://github.com/b13/vh_imagedata#readme",
+		"source": "https://github.com/b13/vh_imagedata",
+		"issues": "https://github.com/b13/vh_imagedata/issues"
+	},
 	"license": [
 		"GPL-2.0-or-later"
 	],
